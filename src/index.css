@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans;
+    line-height: 1.6;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif font-bold;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl leading-tight;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl leading-snug;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl leading-normal;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-accent text-white px-6 py-3 rounded-lg font-medium transition-all duration-200 ease-in-out hover:bg-[#6b0000] focus:outline-none focus:ring-2 focus:ring-accent focus:ring-opacity-50;
+  }
+  
+  .btn-secondary {
+    @apply border-2 border-accent text-accent px-6 py-3 rounded-lg font-medium transition-all duration-200 ease-in-out hover:bg-accent hover:text-white focus:outline-none focus:ring-2 focus:ring-accent focus:ring-opacity-50;
+  }
+  
+  .card {
+    @apply bg-white border border-gray-200 rounded-xl p-6 transition-all duration-200 ease-in-out;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent transition-all duration-200 ease-in-out;
+  }
+  
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16;
+  }
+  
+  .top-bar {
+    @apply bg-white border-b border-gray-200 px-6 py-4 flex items-center justify-between;
+  }
+  
+  .context-header {
+    @apply py-12 px-6 text-center;
+  }
+  
+  .workspace-grid {
+    @apply grid grid-cols-1 lg:grid-cols-3 gap-8 px-6 pb-8;
+  }
+  
+  .primary-workspace {
+    @apply lg:col-span-2;
+  }
+  
+  .secondary-panel {
+    @apply lg:col-span-1;
+  }
+  
+  .proof-footer {
+    @apply bg-gray-50 border-t border-gray-200 px-6 py-6 mt-auto;
+  }
+  
+  .progress-ring {
+    @apply relative;
+  }
+  
+  .progress-ring circle {
+    @apply transition-all duration-500 ease-in-out;
+  }
+  
+  .skill-tag {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-primary-100 text-primary-800;
+  }
+  
+  .confidence-toggle {
+    @apply flex items-center space-x-2 p-2 rounded-lg border border-gray-200 cursor-pointer transition-all duration-200 hover:bg-gray-50;
+  }
+  
+  .confidence-toggle.selected {
+    @apply border-accent bg-accent/10;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
